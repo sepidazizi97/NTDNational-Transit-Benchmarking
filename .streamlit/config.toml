@@ -1,6 +1,11 @@
 [theme]
-primaryColor = "#176C91"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F1F5F9"
-textColor = "#172A3D"
+primaryColor = "#087E86"
+backgroundColor = "#F5F8FB"
+secondaryBackgroundColor = "#EAF0F5"
+textColor = "#142F46"
 font = "sans serif"
+[theme.sidebar]
+backgroundColor = "#12263E"
+secondaryBackgroundColor = "#203C56"
+textColor = "#E6F0F7"
+primaryColor = "#54D6C6"

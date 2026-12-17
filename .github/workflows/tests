@@ -1,4 +1,4 @@
-name: Dashboard data tests
+name: National MB data tests
 on: [push, pull_request]
 permissions:
   contents: read
@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - run: python -m unittest -v test_ntd.py
-      - run: python -m py_compile app.py ntd.py fetch_snapshot.py
+      - run: python -m unittest -v test_mb.py
+      - run: python -m py_compile app.py mb_data.py fetch_snapshot.py
